@@ -1,0 +1,16 @@
+body{ background-color: darkgreen;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+}
+h1{ color: black;
+}
+p{color:black;
+}
+img{
+    width:250px;
+height: auto;
+}
+video{
+    width: 300px;
+height: auto;
+}
